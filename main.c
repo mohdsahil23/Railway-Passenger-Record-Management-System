@@ -23,7 +23,7 @@ typedef struct Passenger {
     int seat;                 /* 0 = waiting */
     struct Passenger *next;
 } Passenger;
-
+ 
 Passenger *head = NULL;                 /* confirmed passengers (linked list) */
 Passenger *front = NULL, *rear = NULL;  /* waiting list (queue) */
 int confirmedCount = 0;
